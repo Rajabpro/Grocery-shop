@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greeny | Fresh &amp; Organic Grocery</title>
+  <meta name="description" content="Fresh organic fruits, vegetables, dairy, eggs, nuts and herbs delivered from trusted farms straight to your home.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="top-bar container">
+      <a href="#contact">Track Order</a><a href="#contact">Help &amp; Support</a>
+    </div>
+    <div class="container header-inner">
+      <a href="#home" class="logo"><span>&#127807;</span><b>Greeny</b><small>Fresh &amp; Organic</small></a>
+
+      <form class="search" id="search-form" role="search">
+        <select aria-label="Category"><option>All Categories</option><option>Fruits</option><option>Vegetables</option><option>Dairy &amp; Eggs</option></select>
+        <input id="search-input" type="search" placeholder="Search for fresh fruits, vegetables..." aria-label="Search products">
+        <button type="submit" aria-label="Search">&#128269;</button>
+      </form>
+
+      <div class="header-icons">
+        <a href="#contact" aria-label="Account">&#128100;</a>
+        <a href="#bestsellers" aria-label="Wishlist">&#9825;</a>
+        <a href="#bestsellers" class="cart" aria-label="Cart">&#128722;<span id="cart-count">0</span></a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+    <nav id="main-nav" class="main-nav" aria-label="Main menu">
+      <div class="container">
+        <a href="#home">Home</a>
+        <a href="#categories">Shop</a>
+        <a href="#offer">Offers</a>
+        <a href="#bestsellers">Best Sellers</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="lead">Eat Fresh, Live Healthy</p>
+          <h1>100% Organic Foods <br>Straight to Your Home</h1>
+          <p>Handpicked fresh produce from trusted farms. Healthy choice for a better you.</p>
+          <div class="hero-actions">
+            <a href="#categories" class="btn">SHOP NOW &rarr;</a>
+            <a href="#about" class="play"><span>&#9654;</span> Learn about our farms</a>
+          </div>
+        </div>
+        <div class="hero-photo"><img src="images/hero.jpg" alt="Smiling woman holding a bag of fresh vegetables"></div>
+      </div>
+    </section>
+
+    <!-- ============ TOP BENEFITS ============ -->
+    <section class="container benefits" aria-label="Benefits">
+      <div><span>&#128666;</span><h4>Free Delivery</h4><p>On orders over $49</p></div>
+      <div><span>&#127807;</span><h4>100% Organic</h4><p>Quality you can trust</p></div>
+      <div><span>&#128274;</span><h4>Secure Payment</h4><p>100% protected</p></div>
+      <div><span>&#128260;</span><h4>Easy Returns</h4><p>Hassle free returns</p></div>
+    </section>
+
+    <!-- ============ SHOP BY CATEGORY ============ -->
+    <section id="categories" class="section container">
+      <h2 class="title">Shop by <span>Category</span></h2>
+      <div class="cat-grid">
+        <article class="cat-card">
+          <img src="images/cat-fruits.jpg" alt="Fruits">
+          <h3>Fruits</h3>
+          <p>20+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+        <article class="cat-card">
+          <img src="images/cat-vegetables.jpg" alt="Vegetables">
+          <h3>Vegetables</h3>
+          <p>30+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+        <article class="cat-card">
+          <img src="images/cat-dairy.jpg" alt="Dairy &amp; Eggs">
+          <h3>Dairy &amp; Eggs</h3>
+          <p>15+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+        <article class="cat-card">
+          <img src="images/cat-potatoes.jpg" alt="Potatoes">
+          <h3>Potatoes</h3>
+          <p>10+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+        <article class="cat-card">
+          <img src="images/cat-nuts.jpg" alt="Nuts &amp; Seeds">
+          <h3>Nuts &amp; Seeds</h3>
+          <p>25+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+        <article class="cat-card">
+          <img src="images/cat-herbs.jpg" alt="Fresh Herbs">
+          <h3>Fresh Herbs</h3>
+          <p>12+ Items</p>
+          <a href="#bestsellers" class="btn btn-small">Shop Now</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SPECIAL OFFER ============ -->
+    <section id="offer" class="offer">
+      <div class="container offer-inner">
+        <img src="images/offer.jpg" alt="Basket full of fresh fruits and vegetables">
+        <div>
+          <p class="script">Special Offer</p>
+          <h2>Get Up To <span>30% OFF</span></h2>
+          <p>On Your First Order. Use code <strong>FRESH30</strong> at checkout.</p>
+          <a href="#bestsellers" class="btn">SHOP NOW &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEST SELLERS ============ -->
+    <section id="bestsellers" class="section container">
+      <h2 class="title">Best <span>Sellers</span></h2>
+      <div class="product-grid" id="product-grid">
+        <article class="product">
+          <img src="images/p-oranges.jpg" alt="Sweet Oranges">
+          <h3>Sweet Oranges</h3>
+          <p class="price">$2.49 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(128)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Sweet Oranges">Add to Cart</button>
+        </article>
+        <article class="product">
+          <img src="images/p-broccoli.jpg" alt="Broccoli">
+          <h3>Broccoli</h3>
+          <p class="price">$1.99 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(96)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Broccoli">Add to Cart</button>
+        </article>
+        <article class="product">
+          <img src="images/p-apples.jpg" alt="Red Apples">
+          <h3>Red Apples</h3>
+          <p class="price">$2.99 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(104)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Red Apples">Add to Cart</button>
+        </article>
+        <article class="product">
+          <img src="images/p-potatoes.jpg" alt="Fresh Potatoes">
+          <h3>Fresh Potatoes</h3>
+          <p class="price">$1.49 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(78)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Fresh Potatoes">Add to Cart</button>
+        </article>
+        <article class="product">
+          <img src="images/p-grapes.jpg" alt="Green Grapes">
+          <h3>Green Grapes</h3>
+          <p class="price">$3.49 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(86)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Green Grapes">Add to Cart</button>
+        </article>
+        <article class="product">
+          <img src="images/p-carrots.jpg" alt="Organic Carrots">
+          <h3>Organic Carrots</h3>
+          <p class="price">$1.79 <small>/kg</small></p>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(95)</span></p>
+          <button class="btn btn-small add-to-cart" data-name="Organic Carrots">Add to Cart</button>
+        </article>
+      </div>
+      <p id="no-results" class="no-results" hidden>No products match your search. Try a different word.</p>
+    </section>
+
+    <!-- ============ HEALTHY KIDS BANNER ============ -->
+    <section class="kids">
+      <div class="container kids-inner">
+        <div>
+          <h2>Healthy Kids, <br><span>Fresh Outside</span></h2>
+          <p>Nutritious food for a stronger and healthier future.</p>
+          <a href="#categories" class="btn">SHOP NOW &rarr;</a>
+        </div>
+        <img src="images/kids.jpg" alt="Happy boy eating fresh vegetables and carrots">
+      </div>
+    </section>
+
+    <!-- ============ WHY GREENY / ABOUT ============ -->
+    <section id="about" class="section container">
+      <h2 class="title">Why <span>Greeny</span></h2>
+      <p class="about-intro">We partner with local farmers who grow without harmful chemicals. Your order is picked the same morning it is packed and delivered, so it reaches your kitchen fresh.</p>
+      <div class="why-grid">
+        <div><span>&#127807;</span><h4>Farm Fresh</h4><p>Handpicked everyday from local farms</p></div>
+        <div><span>&#129388;</span><h4>No Chemicals</h4><p>100% natural and chemical free</p></div>
+        <div><span>&#128666;</span><h4>Fast Delivery</h4><p>Get your order quickly at home</p></div>
+        <div><span>&#127911;</span><h4>24/7 Support</h4><p>We&rsquo;re here to help you anytime</p></div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section id="reviews" class="section container">
+      <h2 class="title">Happy <span>Customers</span></h2>
+      <div class="review-grid">
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;The vegetables arrive crisp and clean. My family noticed the difference in taste straight away.&rdquo;<cite>Amina K.</cite></blockquote>
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;Delivery was early and the fruit was properly ripe. Ordering weekly is now part of my routine.&rdquo;<cite>David M.</cite></blockquote>
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>&ldquo;Good prices for organic food and friendly support when I needed to change my address.&rdquo;<cite>Grace N.</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container contact">
+      <div>
+        <h2 class="title left">Contact <span>Us</span></h2>
+        <p>Questions about an order, delivery times or products? Send us a message and we&rsquo;ll reply within one working day.</p>
+        <ul class="contact-list">
+          <li><strong>Address:</strong> 25 Market Road, Your City</li>
+          <li><strong>Phone:</strong> <a href="tel:+10000000000">+1 000 000 0000</a></li>
+          <li><strong>Email:</strong> <a href="mailto:hello@greeny.com">hello@greeny.com</a></li>
+          <li><strong>Delivery hours:</strong> Daily, 7:00 am &ndash; 8:00 pm</li>
+        </ul>
+      </div>
+      <!-- Netlify forms: submissions appear in your Netlify dashboard -->
+      <form name="contact" method="POST" data-netlify="true" class="contact-form">
+        <input type="hidden" name="form-name" value="contact">
+        <label>Your name <input type="text" name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="container newsletter-band">
+      <div>
+        <h3>Subscribe to Our Newsletter</h3>
+        <p>Get the latest offers, healthy tips and updates in your inbox.</p>
+      </div>
+      <form name="newsletter" method="POST" data-netlify="true" class="newsletter">
+        <input type="hidden" name="form-name" value="newsletter">
+        <input type="email" name="email" placeholder="Enter your email address" aria-label="Email address" required>
+        <button type="submit" class="btn">SUBSCRIBE</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo light"><span>&#127807;</span><b>Greeny</b><small>Fresh &amp; Organic</small></a>
+        <p class="tagline">We deliver 100% organic and fresh products to your inbox.</p>
+        <div class="social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="X">X</a><a href="#" aria-label="YouTube">&#9654;</a></div>
+      </div>
+      <div><h4>Quick Links</h4><a href="#about">About Us</a><a href="#categories">Shop</a><a href="#categories">Categories</a><a href="#reviews">Reviews</a><a href="#contact">Contact Us</a></div>
+      <div><h4>Customer Service</h4><a href="#contact">Track Order</a><a href="#contact">Shipping Policy</a><a href="#contact">Return Policy</a><a href="#contact">Terms &amp; Conditions</a><a href="#contact">Privacy Policy</a></div>
+      <div><h4>My Account</h4><a href="#contact">My Profile</a><a href="#contact">Orders</a><a href="#bestsellers">Wishlist</a><a href="#contact">Addresses</a></div>
+      <div><h4>Download Our App</h4><p class="small">Get our app on Google Play and the App Store.</p><a href="#" class="store">Google Play</a><a href="#" class="store">App Store</a></div>
+    </div>
+    <p class="copyright container">&copy; <span id="year">2026</span> Greeny Store. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
